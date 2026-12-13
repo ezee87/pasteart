@@ -1173,6 +1173,20 @@ html.anim .pa-trazo path { stroke-dashoffset: 1; }
   .pegatina-2 { top: auto; bottom: 5%; left: 0; }
   .pa-blob-1 { inset: 0 16% 0 14%; }
 }
+/* Móvil: todo centrado y entero en una pantalla; la escena se lleva el alto que sobra */
+@media (max-width: 760px) {
+  .portada { min-height: 100svh; padding-block: calc(var(--cab) + .4rem) 1.2rem; display: flex; align-items: center; }
+  .portada-grid { width: 100%; justify-items: center; text-align: center; gap: clamp(.45rem, 1.4svh, .9rem); }
+  .portada-lugar { display: block; max-width: 17.5em; font-size: .72rem; line-height: 1.6; letter-spacing: .14em; text-wrap: balance; }
+  .portada-lugar::before { display: none; }
+  .portada-titulo { font-size: min(13vw, 7.4svh); }
+  .portada-escena { margin: 0; height: clamp(210px, calc(100svh - 29rem), 440px); min-height: 0; }
+  .portada-sub { font-size: clamp(1rem, .9rem + .5vw, 1.12rem); line-height: 1.4; max-width: 21rem; text-wrap: balance; }
+  .portada-acciones { align-items: center; justify-content: center; gap: .7rem; margin-top: .1rem; }
+  .sello { width: 74px; right: 8%; bottom: 0; }
+  .pegatina-1 { right: 2%; }
+  .pegatina-2 { left: 2%; }
+}
 
 /* ---------- Especialidades: tarjetas que se levantan al pasar ---------- */
 .esp-card { transition: translate .6s var(--ease), box-shadow .6s var(--ease); }
